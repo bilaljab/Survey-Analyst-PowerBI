@@ -142,7 +142,7 @@ PowerBI-Data-Professional-Survey/
 
 **Bilal Jabasini**  
 Data Analyst  
-[GitHub Profile](https://github.com/bilaljab)  | [Email](bilal.jabasini@gmail.com)
+[GitHub Profile](https://github.com/bilaljab)  | [Email](mailto:bilal.jabasini@gmail.com)
 
 
 
